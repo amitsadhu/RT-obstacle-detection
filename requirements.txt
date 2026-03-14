@@ -1,0 +1,5 @@
+openvino>=2024.0.0
+picamera2>=0.3.12
+ensemble-boxes>=1.0.9
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
